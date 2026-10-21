@@ -4,7 +4,7 @@ const Header = () => {
     return (
         <header style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '19px 155px' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '24px' }}>
-                <img src="./public/logo.svg" alt="Logo" />
+                <img src="./public/module2/logo.svg" alt="Logo" />
                 <ul style={{ display: 'flex', listStyleType: 'none', gap: '24px' }}>
                     <li style={{ color: '33383F', fontSize: '15px' }}>Features</li>
                     <li style={{ color: '33383F', fontSize: '15px' }}>Pricing</li>

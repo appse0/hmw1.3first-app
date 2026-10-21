@@ -5,7 +5,7 @@ const Footer = () => {
         <footer>
             <div className="footer-main-content">
                 <div className="footer-authors">
-                    <img src="./public/footer-logo.svg" alt="Logo" />
+                    <img src="./public/module2/footer-logo.svg" alt="Logo" />
                     <p>Built by <span>Nikolai Bain</span>.</p>
                     <p>Powered by <span>Webflow</span>.</p>
                 </div>
@@ -34,7 +34,7 @@ const Footer = () => {
                         <p>Sign up for the latest news, company insights, and Whirl updates.</p>
                         <button className="footer-newsletter-button">
                             <p>Your email</p>
-                            <img src="./public/footer-arrow.svg" alt="Arrow" />
+                            <img src="./public/module2/footer-arrow.svg" alt="Arrow" />
                         </button>
 
                     </div>

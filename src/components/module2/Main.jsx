@@ -12,13 +12,13 @@ const Main = () => {
                         <a href="#" className="btn btn-secondary">Learn more</a>
                     </div>
                 </div>
-                <img src="./public/main-content_img.png" alt="Stickers" />
+                <img src="./public/module2/main-content_img.png" alt="Stickers" />
             </div>
 
             <div className="trusted-companies">
                 <h1 className="trusted-companies_name">Trusted by companies of all sizes</h1>
-                <img src="./public/company-logos.svg" alt="Company Logos" />
-                <img src="./public/benefits.svg" alt="Benefits" />
+                <img src="./public/module2/company-logos.svg" alt="Company Logos" />
+                <img src="./public/module2/benefits.svg" alt="Benefits" />
             </div>
 
             <div className="care-frames_container">
@@ -29,9 +29,9 @@ const Main = () => {
                         <div className="care-frame_frame-choice">
 
                             <div className="care-frame_frame-choice-title">
-                                <img src="./public/care-frame1_logo.svg" alt="Care Frame" />
+                                <img src="./public/module2/care-frame1_logo.svg" alt="Care Frame" />
                                 <h3 className="care-frame-title">Anti-loss technology</h3>
-                                <img className="care-frame-arrow" src="./public/care-frame_arrow.svg" alt="Care Frame Arrow" style={{ width: '14.5px', height: '7px' }} />
+                                <img className="care-frame-arrow" src="./public/module2/care-frame_arrow.svg" alt="Care Frame Arrow" style={{ width: '14.5px', height: '7px' }} />
                             </div>
 
                             <p className="care-frame-description" style={{ marginLeft: '60px' }}>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
@@ -40,24 +40,24 @@ const Main = () => {
                     </div>
 
                     <div className="care-frame_frame">
-                        <img src="./public/care-frame2_logo.svg" alt="Care Frame" />
+                        <img src="./public/module2/care-frame2_logo.svg" alt="Care Frame" />
                         <h3 className="care-frame-title">Exchange easily</h3>
-                        <img className="care-frame-arrow" src="./public/care-frame_arrow.svg" alt="Care Frame Arrow" style={{ width: '14.5px', height: '7px' }} />
+                        <img className="care-frame-arrow" src="./public/module2/care-frame_arrow.svg" alt="Care Frame Arrow" style={{ width: '14.5px', height: '7px' }} />
                     </div>
 
                     <div className="care-frame_frame">
-                        <img src="./public/care-frame3_logo.svg" alt="Care Frame" />
+                        <img src="./public/module2/care-frame3_logo.svg" alt="Care Frame" />
                         <h3 className="care-frame-title">Fully encrypted</h3>
-                        <img className="care-frame-arrow" src="./public/care-frame_arrow.svg" alt="Care Frame Arrow" style={{ width: '14.5px', height: '7px' }} />
+                        <img className="care-frame-arrow" src="./public/module2/care-frame_arrow.svg" alt="Care Frame Arrow" style={{ width: '14.5px', height: '7px' }} />
                     </div>
 
                     <div className="care-frame_frame">
-                        <img src="./public/care-frame4_logo.svg" alt="Care Frame" />
+                        <img src="./public/module2/care-frame4_logo.svg" alt="Care Frame" />
                         <h3 className="care-frame-title">Plenty of options</h3>
-                        <img className="care-frame-arrow" src="./public/care-frame_arrow.svg" alt="Care Frame Arrow" style={{ width: '14.5px', height: '7px' }} />
+                        <img className="care-frame-arrow" src="./public/module2/care-frame_arrow.svg" alt="Care Frame Arrow" style={{ width: '14.5px', height: '7px' }} />
                     </div>
                 </div>
-                <img src="./public/care-frame_image.svg" alt="Care Frame Background" />
+                <img src="./public/module2/care-frame_image.svg" alt="Care Frame Background" />
             </div>
 
             <div className="information">
@@ -86,20 +86,20 @@ const Main = () => {
             </div>
 
             <div className="demo">
-                <img src="./public/demo-image.svg" />
+                <img src="./public/module2/demo-image.svg" />
                 <div className="demo-information">
                     <h1 className="demo-title">Set, forget, and then track.</h1>
                     <p className="demo-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                     <div className="demo-sub">
-                        <img src="./public/tick.svg" />
+                        <img src="./public/module2/tick.svg" />
                         <h3>Understand your options</h3>
                     </div>
                     <div className="demo-sub">
-                        <img src="./public/tick.svg" />
+                        <img src="./public/module2/tick.svg" />
                         <h3>No lock-ins</h3>
                     </div>
                     <div className="demo-sub">
-                        <img src="./public/tick.svg" />
+                        <img src="./public/module2/tick.svg" />
                         <h3>You own the shares</h3>
                     </div>
                     <h3 className="demo-button">Book a Demo</h3>
@@ -110,22 +110,22 @@ const Main = () => {
                 <p className="automation-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                 <div className="automation-content">
                     <div className="automation-item">
-                        <img className="automation-icon" src="./public/auto-icon1.svg" alt="Automation Icon" />
+                        <img className="automation-icon" src="./public/module2/auto-icon1.svg" alt="Automation Icon" />
                         <h2 className="automation-item-title">Learn your options.</h2>
                         <p className="automation-item-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
                     </div>
                     <div className="automation-item">
-                        <img className="automation-icon" src="./public/auto-icon2.svg" alt="Automation Icon" />
+                        <img className="automation-icon" src="./public/module2/auto-icon2.svg" alt="Automation Icon" />
                         <h2 className="automation-item-title">Stay informed.</h2>
                         <p className="automation-item-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et doloretro.</p>
                     </div>
                     <div className="automation-item">
-                        <img className="automation-icon" src="./public/auto-icon3.svg" alt="Automation Icon" />
+                        <img className="automation-icon" src="./public/module2/auto-icon3.svg" alt="Automation Icon" />
                         <h2 className="automation-item-title">Automate it all.</h2>
                         <p className="automation-item-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor ipsum.</p>
                     </div>
                     <div className="automation-item">
-                        <img className="automation-icon" src="./public/auto-icon2.svg" alt="Automation Icon" />
+                        <img className="automation-icon" src="./public/module2/auto-icon2.svg" alt="Automation Icon" />
                         <h2 className="automation-item-title">Stay informed.</h2>
                         <p className="automation-item-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod incididunt ut labore et consectetur.</p>
                     </div>
@@ -139,7 +139,7 @@ const Main = () => {
                 </div>
                 <div className="blog-content">
                     <div className="blog-block">
-                        <img src="./public/blog-image1.svg" />
+                        <img src="./public/module2/blog-image1.svg" />
                         <div className="blog-content-text">
                             <div className="blog-category">Improvements</div>
                             <h3 className="blog-title">Automating Daily Tasks from Your Phone</h3>
@@ -148,7 +148,7 @@ const Main = () => {
                         </div>
                     </div>
                     <div className="blog-block">
-                        <img src="./public/blog-image2.svg" />
+                        <img src="./public/module2/blog-image2.svg" />
                         <div className="blog-content-text">
                             <div className="blog-category">Tips & Tricks</div>
                             <h3 className="blog-title">Can You Automate Group Learning?</h3>
@@ -157,7 +157,7 @@ const Main = () => {
                         </div>
                     </div>
                     <div className="blog-block">
-                        <img src="./public/blog-image3.svg" />
+                        <img src="./public/module2/blog-image3.svg" />
                         <div className="blog-content-text">
                             <div className="blog-category">News</div>
                             <h3 className="blog-title">Our $3,000,000 B Round Investors</h3>
@@ -176,11 +176,11 @@ const Main = () => {
                     <button className="btn-primary">Book a Demo</button>
                     <div className="book-demo-details">
                         <div className="book-demo-detail">
-                            <img src="./public/demo-tick.svg" />
+                            <img src="./public/module2/demo-tick.svg" />
                             <p>Free 30-day trial</p>
                         </div>
                         <div className="book-demo-detail">
-                            <img src="./public/demo-tick.svg" />
+                            <img src="./public/module2/demo-tick.svg" />
                             <p>No credit-card required</p>
                         </div>
                     </div>

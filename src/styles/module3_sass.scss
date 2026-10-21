@@ -1,0 +1,535 @@
+/* SCSS */
+$primary-color: #4CAF4F;
+$secondary-color: #263238;
+
+@mixin text-formatting($font-size, $line-height, $font-weight){
+    font-size: $font-size;
+    line-height: $line-height;
+    font-weight: $font-weight;
+}
+
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #4D4D4D;
+}
+
+button {
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+:root {
+    --light: #F5F7FA;
+    --dark: #263238;
+    --grey: #89939E;
+}
+
+/* HEADER */
+
+header {
+    background-color: var(--light);
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 120px;
+    gap: 30px;
+}
+
+.logo img {
+    width: 155px;
+    height: 24px;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-bottom: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 14px;
+}
+
+.nav-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+}
+
+.login-btn {
+    color: $primary-color;
+    background-color: transparent;
+}
+
+.signup-btn {
+    color: white;
+    background-color: $primary-color;
+}
+
+
+/* HERO */
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 96px 144px;
+    gap: 104px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    flex: 1;
+}
+
+.hero-title {
+    @include text-formatting(64px, 76px, 600);
+}
+
+.hero-title span {
+    color: $primary-color;
+}
+
+.hero-subtitle {
+    @include text-formatting(16px, 24px, 400);
+}
+
+
+.hero-image {
+    width: 391px;
+    height: 407px;
+    object-fit: contain;
+}
+
+.register-btn {
+    color: white;
+    background-color: var(--green);
+    width: 128px;
+    height: 52px;
+    margin-top: 16px;
+}
+
+
+/* CLIENTS */
+
+.clients {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 0 40px;
+}
+
+.clients-title,
+.community-title,
+.unlock-title,
+.calendar-title,
+.updates-title {
+    @include text-formatting(36px, 44px, 600);
+}
+
+.clients-title,
+.community-title,
+.updates-title {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.clients-subtitle,
+.community-subtitle,
+.calendar-subtitle,
+.customer-text,
+.customer-source {
+    @include text-formatting(16px, 24px, 400);
+    color: var(--grey);
+}
+
+.clients-subtitle,
+.community-subtitle {
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 24px;
+}
+
+.clients-logos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 136px;
+    padding: 25px 144px;
+    width: 100%;
+}
+
+.clients-logos img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+
+/* COMMUNITY */
+
+.community {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 100px 40px;
+}
+
+.community-title {
+    max-width: 650px;
+}
+
+.community-cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+}
+
+.community-cards img {
+    width: 299px;
+    height: 260px;
+    object-fit: contain;
+}
+
+
+/* UNLOCK */
+
+.unlock {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 42px 144px;
+}
+
+.unlock-image {
+    width: 442px;
+    height: auto;
+    object-fit: contain;
+}
+
+.unlock-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+    flex: 1;
+}
+
+.unlock-title {
+    margin-top: 0;
+}
+
+.unlock-subtitle {
+    @include text-formatting(14px, 20px, 400);
+}
+
+.unlock-btn,
+.calendar-btn,
+.demo-btn {
+    color: white;
+    background-color: var(--green);
+    width: 151px;
+    height: 52px;
+    flex-shrink: 0;
+}
+
+
+/* ACHIEVEMENTS */
+
+.achievements {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    padding: 70px 144px;
+    background-color: var(--light);
+}
+
+.achievements-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.achievements-title {
+    @include text-formatting(36px, 44px, 600);
+}
+
+.achievements-title span {
+    color: var(--green);
+}
+
+.achievements-subtitle {
+    @include text-formatting(16px, 24px, 400);
+}
+
+.achievements-image {
+    width: 540px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* CALENDAR */
+
+.calendar {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 42px 144px;
+}
+
+.calendar-image {
+    width: 442px;
+    height: auto;
+    object-fit: contain;
+}
+
+.calendar-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    flex: 1;
+}
+
+.calendar-title {
+    margin-top: 0;
+}
+
+.calendar-subtitle {
+    @include text-formatting(14px, 20px, 400);
+}
+
+.calendar-btn {
+    align-self: flex-start;
+}
+
+
+/* CUSTOMER */
+
+.customer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 78px;
+    padding: 33px 144px;
+    background-color: var(--light);
+}
+
+.customer-image {
+    width: 326px;
+    height: auto;
+    object-fit: contain;
+}
+
+.customer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+}
+
+.customer-text {
+    @include text-formatting(16px, 24px, 400);
+}
+
+.customer-author {
+    @include text-formatting(20px, 28px, 600);
+    color: var(--green);
+}
+
+.customer-source {
+    @include text-formatting(16px, 24px, 400);
+}
+
+.customer-logos {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* UPDATES */
+
+.updates {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 48px 165px;
+}
+
+.updates-title {
+    margin-top: 0;
+}
+
+.updates-subtitle {
+    @include text-formatting(16px, 24px, 400);
+    color: var(--grey);
+    text-align: center;
+    padding: 0 80px;
+    max-width: 1000px;
+}
+
+.updates-image {
+    width: 100%;
+    height: auto;
+    margin-top: 16px;
+}
+
+
+/* DEMO — бывший FRAME16 */
+
+.demo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    padding: 32px 100px;
+    background-color: var(--light);
+}
+
+.demo-title {
+    @include text-formatting(64px, 76px, 600);
+    text-align: center;
+}
+
+.demo-btn {
+    margin-bottom: 32px;
+}
+
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+    padding: 64px 165px;
+    background-color: var(--dark);
+    color: white;
+}
+
+.company-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.footer-logo {
+    width: 191px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.company-info-text {
+    @include text-formatting(14px, 20px, 400);
+    color: var(--light);
+}
+
+.social-links {
+    width: 176px;
+    height: 32px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: row;
+    gap: 36px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    min-width: 140px;
+}
+
+.footer-column-title {
+    @include text-formatting(20px, 28px, 600);
+    color: var(--light);
+    margin-bottom: 24px;
+}
+
+.footer-column ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
+.footer-column li {
+    margin-bottom: 12px;
+    @include text-formatting(14px, 20px, 400);
+    color: var(--light);
+}
+
+.email-button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 255px;
+    padding: 12px;
+    background-color: #545B64;
+    color: #D9DBE1;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.email-button img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+
