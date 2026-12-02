@@ -8,6 +8,8 @@ import Footer from './components/module2/Footer' */
 // import Main from './components/module3_sass/Main'
 // import Footer from './components/module3_sass/Footer'
 
+/* Пропсы (props) — это способ передачи данных от родительского компонента к дочернему. 
+
 import ProductList from './components/module4_useState/ProductList'
 import Cart from './components/module4_useState/Cart'
 import FilterCategory from './components/module4_useState/CategoryFilter'
@@ -44,8 +46,6 @@ function App() {
   })
  
 
-
-
   return (
     <div>
       <FilterCategory setSelected={setSelectedCategory} />
@@ -54,5 +54,16 @@ function App() {
     </div>
   )
 }
+*/
 
-export default App
+//Хуки
+import Usetimerbody from './components/module5_hooks/usetimerbody.jsx'
+const App = () => {
+  return (
+    <div>
+      <Usetimerbody />
+    </div>
+  )
+}
+
+export default App 
